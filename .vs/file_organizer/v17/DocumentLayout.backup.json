@@ -1,0 +1,37 @@
+{
+  "Version": 1,
+  "WorkspaceRootPath": "C:\\Users\\ardam\\Desktop\\C ile programlama\\file_organizer\\",
+  "Documents": [
+    {
+      "AbsoluteMoniker": "D:0:0:{D1468767-4E83-4B4C-9D1B-08AB939154E0}|file_organizer\\file_organizer.vcxproj|C:\\Users\\ardam\\Desktop\\C ile programlama\\file_organizer\\file_organizer\\file_organizer.cpp||{D0E1A5C6-B359-4E41-9B60-3365922C2A22}",
+      "RelativeMoniker": "D:0:0:{D1468767-4E83-4B4C-9D1B-08AB939154E0}|file_organizer\\file_organizer.vcxproj|solutionrelative:file_organizer\\file_organizer.cpp||{D0E1A5C6-B359-4E41-9B60-3365922C2A22}"
+    }
+  ],
+  "DocumentGroupContainers": [
+    {
+      "Orientation": 0,
+      "VerticalTabListWidth": 256,
+      "DocumentGroups": [
+        {
+          "DockedWidth": 200,
+          "SelectedChildIndex": 0,
+          "Children": [
+            {
+              "$type": "Document",
+              "DocumentIndex": 0,
+              "Title": "file_organizer.cpp",
+              "DocumentMoniker": "C:\\Users\\ardam\\Desktop\\C ile programlama\\file_organizer\\file_organizer\\file_organizer.cpp",
+              "RelativeDocumentMoniker": "file_organizer\\file_organizer.cpp",
+              "ToolTip": "C:\\Users\\ardam\\Desktop\\C ile programlama\\file_organizer\\file_organizer\\file_organizer.cpp",
+              "RelativeToolTip": "file_organizer\\file_organizer.cpp",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAABAAAABSAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000677|",
+              "WhenOpened": "2026-02-11T06:47:52.7Z",
+              "EditorCaption": ""
+            }
+          ]
+        }
+      ]
+    }
+  ]
+}
